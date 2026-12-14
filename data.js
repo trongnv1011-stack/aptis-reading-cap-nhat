@@ -2353,12 +2353,12 @@ window.APTIS_READING_UPDATE_DATA = {
       "label": "Test 2",
       "shortTitle": "The Honey Bee Dance",
       "topic": "The Honey Bee Dance",
-      "note": "Lưu ý từ đề gốc: Đề tổng hợp theo trí nhớ học viên (soạn hỗ trợ bằng AI), hãy làm & dịch kỹ để nạp từ vựng tiến bộ.",
+      "note": "",
       "headings": [
         "A complete picture",
-        "Different sources",
+        "Attracting and defense",
         "Distance and location",
-        "The confused information",
+        "The confusing information",
         "Dedication to research",
         "Dance with other senses",
         "Distinguish between far and near"
@@ -2369,11 +2369,11 @@ window.APTIS_READING_UPDATE_DATA = {
           "letter": "A",
           "text": "For almost a century, one question about honeybees has fascinated scientists: how does a bee tell her sisters where to find flowers? The first person to answer it was the Austrian scientist Karl von Frisch. He spent much of his working life watching bees, and he was not a man who gave up easily. He built glass-sided hives so that he could see everything that happened inside, and he followed individual bees for hour after hour, year after year. Many of his colleagues thought the idea of a bee \"language\" was silly, but his patience and hard work were rewarded in 1973, when he won a Nobel Prize.",
           "answer": "Dedication to research",
-          "viSummary": "Nhà khoa học Áo Karl von Frisch dành phần lớn đời làm việc để quan sát ong, xây tổ kính, theo dõi từng con ong hết giờ này sang năm khác dù đồng nghiệp chê cười, và đoạt giải Nobel năm 1973.",
-          "tip": "'spent much of his working life', 'not a man who gave up easily', 'patience and hard work' = sự tận tụy với nghiên cứu → 'Dedication to research'.",
+          "viSummary": "Trong gần một thế kỷ, một câu hỏi về ong mật luôn khiến các nhà khoa học mê mẩn: làm thế nào ong chỉ cho đồng loại nơi tìm hoa? Người đầu tiên giải đáp là nhà khoa học người Áo Karl von Frisch. Ông dành phần lớn đời làm việc để quan sát ong, không dễ bỏ cuộc, xây tổ có thành kính và theo dõi từng con ong hết giờ này sang năm khác. Dù nhiều đồng nghiệp cho rằng ý tưởng 'ngôn ngữ của ong' thật ngớ ngẩn, sự kiên nhẫn và nỗ lực của ông đã được đền đáp bằng giải Nobel năm 1973.",
+          "tip": "'spent much of his working life', 'not a man who gave up easily', 'hour after hour, year after year', 'patience and hard work' = sự tận tụy với nghiên cứu → 'Dedication to research'.",
           "keywords": [
             "spent much of his working life",
-            "did not give up",
+            "gave up easily",
             "year after year",
             "patience and hard work"
           ],
@@ -2385,42 +2385,52 @@ window.APTIS_READING_UPDATE_DATA = {
             {
               "word": "glass-sided hive",
               "meaning": "tổ ong có thành kính"
+            },
+            {
+              "word": "rewarded",
+              "meaning": "được đền đáp"
             }
           ]
         },
         {
           "id": "u_p4_t2_B",
           "letter": "B",
-          "text": "Von Frisch's method was simple but careful. First, he painted small coloured dots on the bees so that he could recognise each one. Then he put out dishes of sugar water and waited for a bee to find them. He changed one thing at a time: how far the dishes were from the hive, and what kind of food they held. Each time, he watched what the bee did when she returned to the hive and how the other bees reacted. He repeated every experiment many times, because one test could never explain everything. Slowly, test by test, he put together the whole story of how bees share information.",
-          "answer": "A complete picture",
-          "viSummary": "Von Frisch chấm màu lên từng con ong, thay đổi từng yếu tố một và lặp đi lặp lại nhiều thí nghiệm để ghép dần thành bức tranh toàn cảnh về cách ong chia sẻ thông tin.",
-          "tip": "Câu chốt giải mã tiêu đề: 'one test could never explain everything. Slowly, test by test, he put together the whole story' (= bức tranh trọn vẹn) → 'A complete picture'.",
+          "text": "Honey bees use a special movement called the waggle dance to communicate the location of pollen sources to other members of their colony. When a worker bee finds flowers rich in pollen, it returns to the hive and performs this dance to share information. The direction of its movements indicates where the flowers are located, while the duration of the waggle dance tells other bees how far away the food source is. By observing these movements, other bees can easily find the flowers and collect pollen.",
+          "answer": "Distance and location",
+          "viSummary": "Ong mật sử dụng một chuyển động đặc biệt gọi là điệu nhảy lắc đuôi (waggle dance) để báo vị trí nguồn phấn hoa cho các thành viên khác trong đàn. Hướng chuyển động cho biết hoa nằm ở đâu (location), trong khi thời lượng của điệu nhảy cho biết nguồn thức ăn xa bao nhiêu (distance). Nhờ quan sát các chuyển động này, ong khác dễ dàng tìm thấy hoa và thu phấn.",
+          "tip": "Khớp trực diện câu 3: 'where the flowers are located' (= location) và 'how far away the food source is' (= distance) → 'Distance and location'.",
           "keywords": [
-            "repeated every experiment",
-            "put together the whole story"
+            "location of pollen sources",
+            "direction of its movements indicates where",
+            "duration ... tells other bees how far away"
           ],
           "vocab": [
             {
-              "word": "put together",
-              "meaning": "ghép lại, tổng hợp lại"
+              "word": "waggle dance",
+              "meaning": "điệu nhảy lắc đuôi của ong"
             },
             {
-              "word": "experiment",
-              "meaning": "thí nghiệm"
+              "word": "pollen sources",
+              "meaning": "nguồn phấn hoa"
+            },
+            {
+              "word": "duration",
+              "meaning": "thời lượng, khoảng thời gian"
             }
           ]
         },
         {
           "id": "u_p4_t2_C",
           "letter": "C",
-          "text": "The first thing he tested was how far away the food should be. When he placed it close to the hive, within about 50 metres, the bee that found it performed a round dance, walking in small circles first one way and then the other. When he moved the dishes to a middle distance, between 50 and 150 metres, the bees performed a crescent-shaped dance, which lies between the two other dances. Beyond that, the dance changed completely: the bee ran forward in a straight line while shaking her body, then circled back and repeated the movement. This was the waggle dance. The three dances looked so different that the hive could tell at once whether the food was near, at a middle distance or far away. Bees that saw the round dance searched near the hive, while those that saw the waggle dance flew much further.",
+          "text": "Honey bees use different dancing patterns to distinguish between nearby and distant pollen sources. When flowers are located within 50 metres of the hive, worker bees usually perform a circular dance to inform others about the food. However, when the flowers are around 150 metres away, they perform a waggle dance to provide more information about the direction and distance. These different movements help other bees decide how far they need to travel to collect pollen.",
           "answer": "Distinguish between far and near",
-          "viSummary": "Ông thử nghiệm khoảng cách thức ăn: gần (<50m) ong nhảy điệu tròn, trung bình (50–150m) nhảy hình lưỡi liềm, xa hơn nhảy điệu lắc đuôi (waggle dance) giúp cả tổ biết ngay gần hay xa.",
-          "tip": "Khớp trực tiếp: 'tell at once whether the food was near, at a middle distance or far away' → 'Distinguish between far and near'.",
+          "viSummary": "Ong mật dùng các kiểu nhảy khác nhau để phân biệt giữa nguồn phấn hoa gần và xa. Khi hoa cách tổ trong vòng 50 mét, ong thợ thường nhảy vòng tròn (circular dance). Tuy nhiên, khi hoa cách khoảng 150 mét, chúng nhảy điệu lắc đuôi (waggle dance) để cung cấp thêm thông tin về hướng và khoảng cách.",
+          "tip": "Khớp nguyên văn ngay câu đầu: 'distinguish between nearby and distant pollen sources' (nearby = near, distant = far) → 'Distinguish between far and near'.",
           "keywords": [
-            "round dance",
-            "waggle dance",
-            "whether the food was near ... or far away"
+            "distinguish between nearby and distant",
+            "within 50 metres",
+            "circular dance",
+            "around 150 metres away"
           ],
           "vocab": [
             {
@@ -2428,100 +2438,122 @@ window.APTIS_READING_UPDATE_DATA = {
               "meaning": "phân biệt giữa"
             },
             {
-              "word": "waggle dance",
-              "meaning": "điệu nhảy lắc đuôi của ong"
+              "word": "nearby and distant",
+              "meaning": "gần và xa"
+            },
+            {
+              "word": "circular dance",
+              "meaning": "điệu nhảy vòng tròn"
             }
           ]
         },
         {
           "id": "u_p4_t2_D",
           "letter": "D",
-          "text": "Next, von Frisch asked whether the dance also described the food itself. He offered the bees different sources of food, from very weak sugar water to very sweet sugar water, and compared their behaviour. The results were clear. At a weak source, the bee danced only briefly, or not at all, and few bees followed her. At a very sweet source, she danced for a long time with great energy, and many followers hurried to the dish. In other words, the bees did not simply say, \"There is food here.\" They also said how good each source was, so the hive could send more workers to the best places and ignore the poor ones.",
-          "answer": "Different sources",
-          "viSummary": "Ông thử cho ong nước đường nhạt đến rất ngọt: nguồn kém ong nhảy qua loa ít con theo, nguồn ngọt ong nhảy hăng say thu hút nhiều ong thợ đến nơi tốt nhất.",
-          "tip": "Khớp trực tiếp từ khóa lặp: 'offered the bees different sources of food', 'how good each source was' → 'Different sources'.",
+          "text": "Honey bees use special chemical substances called pheromones to communicate with each other and protect their colony. The queen bee releases specific pheromones to attract male bees (drones) during mating. Worker bees also produce and recognise chemical signals that help members of the same colony identify one another. These signals are important when a bee enters another hive, as unfamiliar bees may be recognised as intruders and attacked with their stings. Therefore, pheromones play an important role in both attracting mates and defending the hive against outsiders.",
+          "answer": "Attracting and defense",
+          "viSummary": "Ong mật dùng chất hóa học đặc biệt gọi là pheromone để giao tiếp và bảo vệ đàn. Ong chúa tiết pheromone thu hút ong đực khi giao phối; ong thợ nhận diện tín hiệu hóa học để phân biệt đồng loại và tấn công kẻ xâm nhập từ tổ khác. Vì vậy pheromone đóng vai trò quan trọng trong cả việc thu hút bạn tình lẫn bảo vệ tổ.",
+          "tip": "Câu chốt đoạn nêu đúng 2 từ khóa tiêu đề: 'both attracting mates and defending the hive against outsiders' → 'Attracting and defense'.",
           "keywords": [
-            "different sources of food",
-            "weak source",
-            "very sweet source"
+            "attract male bees",
+            "protect their colony",
+            "intruders",
+            "both attracting mates and defending the hive"
           ],
           "vocab": [
             {
-              "word": "sugar water",
-              "meaning": "nước đường"
+              "word": "chemical substances",
+              "meaning": "các chất hóa học"
             },
             {
-              "word": "ignore",
-              "meaning": "phớt lờ, bỏ qua"
+              "word": "intruder",
+              "meaning": "kẻ xâm nhập"
+            },
+            {
+              "word": "defend against outsiders",
+              "meaning": "bảo vệ chống lại kẻ bên ngoài"
             }
           ]
         },
         {
           "id": "u_p4_t2_E",
           "letter": "E",
-          "text": "A dance is never the only message in the hive. Bees also talk to each other with pheromones, chemicals that other bees can smell. The queen produces a pheromone that tells the workers she is alive and healthy, and it stops them from raising a new queen. When a worker stings an intruder, she releases an alarm pheromone, and within seconds other guards rush to the entrance to help her. A third pheromone is used to guide lost bees back to the hive. During a dance, the followers also touch the dancer and smell the flowers on her body, so they receive information through several senses at once. Together, the dance and the pheromones make a rich message.",
+          "text": "Honey bees do not rely only on dancing movements to communicate with each other. They also use other senses, especially smell and sound, to exchange information. For example, bees can recognise the scent of flowers through their sense of smell and use it to identify pollen sources. They can also detect vibrations and sounds produced by other bees inside the hive. By combining these signals with the waggle dance, honey bees can understand messages more effectively and find food more easily.",
           "answer": "Dance with other senses",
-          "viSummary": "Ngoài điệu nhảy, ong còn giao tiếp bằng pheromone (mùi hóa học), chạm vào con ong nhảy và ngửi mùi hoa trên thân nó — tiếp nhận thông tin qua nhiều giác quan cùng lúc.",
-          "tip": "Khớp trực tiếp: 'receive information through several senses at once. Together, the dance and the pheromones' → 'Dance with other senses'.",
+          "viSummary": "Ong mật không chỉ dựa vào điệu nhảy để giao tiếp mà còn dùng các giác quan khác, đặc biệt là khứu giác và thính giác. Chúng nhận diện mùi hương hoa và cảm nhận rung động, âm thanh từ ong khác trong tổ; kết hợp các tín hiệu này với điệu nhảy lắc đuôi giúp chúng hiểu thông điệp hiệu quả hơn.",
+          "tip": "Khớp trực tiếp câu 2 & câu cuối: 'use other senses, especially smell and sound' + 'combining these signals with the waggle dance' → 'Dance with other senses'.",
           "keywords": [
-            "pheromones",
-            "touch the dancer and smell",
-            "several senses at once"
+            "use other senses",
+            "smell and sound",
+            "detect vibrations",
+            "combining these signals with the waggle dance"
           ],
           "vocab": [
             {
-              "word": "pheromone",
-              "meaning": "chất dẫn dụ sinh học (mùi hương)"
+              "word": "rely on",
+              "meaning": "dựa vào"
             },
             {
-              "word": "intruder",
-              "meaning": "kẻ xâm nhập"
+              "word": "scent of flowers",
+              "meaning": "mùi hương của hoa"
+            },
+            {
+              "word": "detect vibrations",
+              "meaning": "cảm nhận / phát hiện rung động"
             }
           ]
         },
         {
           "id": "u_p4_t2_F",
           "letter": "F",
-          "text": "To send a bee to the right place, a dance must say two things: how far to fly and which way to go. The distance is shown by the straight run: the longer it lasts, the further away the food is, at roughly 1 second for every kilometre. The direction is shown by the angle of the run, and the sun is the guide. If the dancer runs straight up the honeycomb, the food lies in the same direction as the sun. If she runs 30 degrees to the right of straight up, the bees must fly 30 degrees to the right of the sun. As the sun moves, the dancer slowly changes the angle of her run to match. With these two pieces of information, a follower can find a place she has never seen.",
-          "answer": "Distance and location",
-          "viSummary": "Điệu nhảy chỉ rõ hai yếu tố: khoảng cách (độ dài đoạn chạy thẳng, khoảng 1 giây/km) và phương hướng/vị trí (góc chạy so với hướng mặt trời).",
-          "tip": "Câu 1 & 2 nêu đích danh 2 yếu tố: 'how far to fly and which way to go', 'The distance is shown...', 'The direction is shown...' → 'Distance and location'.",
+          "text": "Scientists once conducted an interesting experiment by introducing a small robotic bee into a honey bee colony. The robot performed movements similar to the waggle dance to guide real bees towards a field where flowers were believed to contain nectar. Surprisingly, the worker bees followed the robot and successfully arrived at the field. However, they could not find the expected food source because they could not actually see the flowers. This experiment showed that following dance instructions alone was not always enough for bees to locate food successfully.",
+          "answer": "The confusing information",
+          "viSummary": "Các nhà khoa học từng thí nghiệm đưa một con ong robot nhỏ vào đàn ong để nhảy điệu lắc đuôi dẫn ong thật tới một cánh đồng. Bất ngờ là ong thợ đi theo và tới đúng cánh đồng, nhưng lại không tìm được nguồn thức ăn như mong đợi vì không thực sự thấy hoa. Thí nghiệm cho thấy chỉ làm theo chỉ dẫn điệu nhảy thôi không phải lúc nào cũng đủ.",
+          "tip": "Con ong robot phát tín hiệu khiến ong thật bay tới nhưng không tìm thấy hoa như kỳ vọng ('could not find the expected food source', 'dance instructions alone was not always enough') → 'The confusing information'.",
           "keywords": [
-            "how far to fly and which way to go",
-            "The distance",
-            "The direction"
+            "small robotic bee",
+            "could not find the expected food source",
+            "dance instructions alone was not always enough"
           ],
           "vocab": [
             {
-              "word": "honeycomb",
-              "meaning": "tầng sáp tổ ong"
+              "word": "conduct an experiment",
+              "meaning": "tiến hành một thí nghiệm"
             },
             {
-              "word": "angle",
-              "meaning": "góc (độ)"
+              "word": "nectar",
+              "meaning": "mật hoa"
+            },
+            {
+              "word": "locate food",
+              "meaning": "xác định vị trí thức ăn"
             }
           ]
         },
         {
           "id": "u_p4_t2_G",
           "letter": "G",
-          "text": "Of course, the message does not always arrive clearly. A dancer is not a machine, and the angle of her run can be wrong by several degrees. Followers also pick up a slightly different message each time, so two bees may fly to different places. Some experiments confused the bees completely. When a hive is laid flat, \"straight up\" no longer exists, and the dancers' movements point everywhere. In another test, bees flew through a narrow tunnel with patterned walls. The walls seemed to rush past, so the bees thought the trip was longer than it really was, and their dance sent the followers to the wrong place. Surprisingly, small mistakes may even help the colony, because they send a few bees to explore new flowers.",
-          "answer": "The confused information",
-          "viSummary": "Thông điệp không phải lúc nào cũng rõ ràng: góc nhảy có thể lệch vài độ, và vài thí nghiệm làm ong bối rối hoàn toàn khiến chúng dẫn đồng loại bay nhầm chỗ.",
-          "tip": "Khớp trực tiếp: 'message does not always arrive clearly', 'experiments confused the bees completely', 'wrong place' → 'The confused information'.",
+          "text": "The honey bee dance is a remarkable communication system that involves several different activities within the colony. Through their movements, bees can share information about food availability, guide other workers and coordinate their daily tasks. However, the dance is only one part of their social behaviour. Bees also cooperate in building their hive, caring for young bees and maintaining the temperature inside their home. All these activities work together to ensure the survival and development of the colony. Understanding how these different behaviours are connected helps scientists see how honey bees organise their lives as a community.",
+          "answer": "A complete picture",
+          "viSummary": "Điệu nhảy của ong là hệ thống giao tiếp tuyệt vời nhưng chỉ là một phần trong hành vi xã hội của chúng. Ong còn phối hợp xây tổ, chăm ong non và duy trì nhiệt độ trong tổ. Tất cả các hoạt động này kết hợp cùng nhau; hiểu cách các hành vi này liên kết giúp các nhà khoa học nhìn thấy bức tranh toàn cảnh về cách ong tổ chức đời sống cộng đồng.",
+          "tip": "'the dance is only one part... All these activities work together... Understanding how these different behaviours are connected helps scientists see how honey bees organise their lives' = bức tranh hoàn chỉnh/toàn cảnh → 'A complete picture'.",
           "keywords": [
-            "does not always arrive clearly",
-            "confused the bees completely",
-            "wrong place"
+            "only one part of their social behaviour",
+            "All these activities work together",
+            "how these different behaviours are connected"
           ],
           "vocab": [
             {
-              "word": "colony",
-              "meaning": "đàn / bầy (ong, kiến)"
+              "word": "coordinate",
+              "meaning": "phối hợp, điều phối"
             },
             {
-              "word": "patterned walls",
-              "meaning": "bức tường có hoa văn"
+              "word": "social behaviour",
+              "meaning": "hành vi xã hội"
+            },
+            {
+              "word": "ensure survival",
+              "meaning": "đảm bảo sự sống còn"
             }
           ]
         }
